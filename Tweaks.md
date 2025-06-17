@@ -6,15 +6,15 @@ Disabling Teleporter wand from Farlanders because made infinite teleportation (h
 
 # **1.16.5 FORGE**
 
-'MixinUtl'
+`MixinUtl`
 
 Replaces the GLFW call with System.nanoTime() on the server, to avoid the cost of JNI calls caused by getAsLong().
 
-'MixinDEUF'
+`MixinDEUF`
 
 Avoid spam logs of "Changing UUID of entity ..." caused by DEUF mod
 
-'MixinGlobalTrigger'
+`MixinGlobalTrigger`
 
 Increase onWorldTick performances of GlobalTrigger from Infinite Abyss
 
